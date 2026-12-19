@@ -3,12 +3,14 @@
   <div class="container section-title" data-aos="fade-up">
     <h2>About</h2>
     <p>
-      Hi there! 👋 I'm Prasun. I am a software engineer with almost 3 years of
-      experience, working at ION Group. Our current project is the Fidessa
-      equities & derivatives trading platform where I'm responsible for
-      developing and maintaining the front-end (Angular) and adapter (C++)
-      components. I have also interned at NRI Financial Technologies as a
-      software developer, where I worked on their Human Resource Portal.
+      Hi there! 👋 I'm Prasun. I have over {{ yearsOfExperience }} years of
+      experience as a software engineer working on front-office equities and
+      derivatives trading applications. My work has spanned front-end
+      development in Angular and TypeScript as well as a middleware adapter
+      layer in C++ that translates protocols for a legacy backend. In practice,
+      I’ve focused on designing and implementing components, keeping
+      communication reliable between the UI and backend systems, and picking up
+      new tools quickly as requirements evolve.
     </p>
     <p>
       Over the period my Software Engineering career, I've worked with multiple
@@ -49,34 +51,36 @@
                 <i class="bi bi-chevron-right"></i>
                 <strong>Current company:</strong>
                 <a href="https://iongroup.com/">
-                  <span href="">ION Group</span>
+                  <span href="">ION Investment Group</span>
                 </a>
               </li>
               <li>
-                <i class="bi bi-chevron-right"></i> <strong>University:</strong>
-                <a href="http://nsut.ac.in/en/home">
-                  <span>Netaji Subhas University of Technology</span>
-                </a>
+                <i class="bi bi-chevron-right"></i> <strong>YOE:</strong>
+                <span
+                  >{{ yearsOfExperience }} years
+                  @if (monthsOfExperience > 0) {
+                    {{ monthsOfExperience }} months
+                  }
+                </span>
               </li>
             </ul>
           </div>
           <div class="col-lg-6">
             <ul>
               <li>
-                <i class="bi bi-chevron-right"></i> <strong>Birthday:</strong>
-                <span>27 January 1999</span>
-              </li>
-              <li>
-                <i class="bi bi-chevron-right"></i> <strong>City:</strong>
-                <span>Noida, India</span>
-              </li>
-              <li>
-                <i class="bi bi-chevron-right"></i> <strong>YOE:</strong>
-                <span>3 years</span>
+                <i class="bi bi-chevron-right"></i> <strong>University:</strong>
+                <a href="http://nsut.ac.in/en/home">
+                  <span>Netaji Subhas University of Technology</span>
+                </a>
               </li>
               <li>
                 <i class="bi bi-chevron-right"></i> <strong>Degree:</strong>
                 <span>Bachelors of Engineering</span>
+              </li>
+              <li>
+                <i class="bi bi-chevron-right"></i>
+                <strong>Specialization:</strong>
+                <span>Information Technology</span>
               </li>
             </ul>
           </div>
